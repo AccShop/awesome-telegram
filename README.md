@@ -93,6 +93,7 @@
 | 超级索引  | [@CJSY](https://t.me/CJSY?start=7337342691)                  | 发送词语即可搜索关联群组与频道资源，老牌搜索机器人超级索引邀请好友，新人使用直接领取1.88U！！(完成1次有效搜索)         |
 | Super搜索       | [@Super](https://t.me/Super?start=ref-7337342691)                | 查询群组、频道、影视、音乐或机器人         |
 | 神马搜索 | [@smss](https://t.me/smss?start=spread_7337342691)                  | 发送词语即可搜索关联群组与频道资源，连续签到一周送3USDT        |
+| 秒搜 | [@miao6bot](https://t.me/miao6bot?start=seo) | 中文搜索机器人，发送关键词搜索公开群组、频道、视频与资源。网页版：[miao6bot.cc](https://miao6bot.cc) |
 | 电报会员机器人   | [@kttgvip_bot](https://t.me/kttgvip_bot)            | 低价自助开通电报会员机器人，支持USDT、微信、支付宝等支付，1秒克隆同款机器人。会员自动开通机器人  欢迎大家免费克隆 1秒免费做同款机器人，赚美金usdt、自动开通会员、全网最低价格、9大功能让你拥有自己的机器人|
 
 <br>
